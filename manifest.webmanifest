@@ -3,7 +3,6 @@
  "short_name": "Листы",
  "description": "Раскрой фанеры и OSB с наименьшим остатком",
  "lang": "ru",
- "id": "./",
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
